@@ -1,0 +1,8 @@
+# Virtual Environments
+.venv/
+uv.lock
+
+
+# video files
+captured_frames
+mv.mp4
